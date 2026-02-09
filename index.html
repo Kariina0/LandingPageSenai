@@ -3,14 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EducaTech Academy</title>
+  <meta name="description" content="EducaTech Academy - Transformando conhecimento em oportunidades reais através de cursos online, mentorias e preparação profissional.">
+  <title>EducaTech Academy - Educação Tecnológica de Qualidade</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="hero">
+  <!-- Navegação -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">EducaTech</div>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Início</a></li>
+        <li><a href="#services" class="nav-link">Serviços</a></li>
+        <li><a href="#about" class="nav-link">Sobre</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contact" class="nav-link">Contato</a></li>
+      </ul>
+      <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Alternar modo escuro">
+        🌙
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
     <h1>EducaTech Academy</h1>
     <p>Transformando conhecimento em oportunidades reais</p>
+    <a href="#contact" class="cta-button">Comece Agora</a>
     <img 
       src="escolaIcon.webp" 
       alt="Ícone representando educação e aprendizado" 
@@ -19,64 +39,188 @@
   </header>
 
   <main>
-    <section class="services">
+    <!-- Serviços -->
+    <section class="services" id="services">
       <h2>Nossos Serviços</h2>
       <div class="cards">
         <div class="card">
+          <div class="card-icon">💻</div>
           <h3>Cursos Online</h3>
-          <p>Aprenda programação, lógica e tecnologia do zero.</p>
+          <p>Aprenda programação, lógica e tecnologia do zero com aulas práticas e projetos reais.</p>
         </div>
         <div class="card">
+          <div class="card-icon">🎯</div>
           <h3>Mentorias</h3>
-          <p>Acompanhamento personalizado para sua evolução.</p>
+          <p>Acompanhamento personalizado para sua evolução profissional com especialistas do mercado.</p>
         </div>
         <div class="card">
+          <div class="card-icon">🚀</div>
           <h3>Preparação Profissional</h3>
-          <p>Treinamento focado no mercado de trabalho.</p>
+          <p>Treinamento focado no mercado de trabalho, incluindo portfolio e entrevistas.</p>
         </div>
       </div>
     </section>
 
-    <section class="about">
+    <!-- Sobre Nós -->
+    <section class="about" id="about">
       <h2>Sobre Nós</h2>
-      <p>
-        A EducaTech Academy nasceu com a missão de democratizar o acesso à educação
-        tecnológica de qualidade, ajudando pessoas a conquistarem novas oportunidades
-        profissionais através do conhecimento.
-      </p>
+      <div class="about-content">
+        <p>
+          A EducaTech Academy nasceu com a missão de democratizar o acesso à educação
+          tecnológica de qualidade, ajudando pessoas a conquistarem novas oportunidades
+          profissionais através do conhecimento.
+        </p>
+        <div class="values">
+          <div class="value-item">
+            <h4>Nossa Missão</h4>
+            <p>Tornar a educação tecnológica acessível para todos.</p>
+          </div>
+          <div class="value-item">
+            <h4>Nossa Visão</h4>
+            <p>Ser referência em transformação digital e capacitação profissional.</p>
+          </div>
+          <div class="value-item">
+            <h4>Nossos Valores</h4>
+            <p>Excelência, inovação e compromisso com o aluno.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="contact">
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <h2>Perguntas Frequentes</h2>
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question">
+            Como funcionam os cursos online?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Nossos cursos são 100% online e você pode acessar quando quiser. Oferecemos videoaulas, materiais complementares, projetos práticos e suporte de instrutores.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Preciso ter conhecimento prévio?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Não! Nossos cursos são projetados para iniciantes. Começamos do básico e avançamos gradualmente, garantindo que você compreenda cada conceito.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Qual a duração dos cursos?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>A duração varia de acordo com o curso escolhido, mas em média nossos cursos têm entre 3 a 6 meses, com flexibilidade para você aprender no seu ritmo.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Recebo certificado ao concluir?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Ao concluir o curso e os projetos práticos, você recebe um certificado digital de conclusão reconhecido pelo mercado.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Como funciona a mentoria?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>A mentoria oferece acompanhamento individualizado com encontros semanais, revisão de código, orientação de carreira e suporte direto com profissionais experientes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contact" id="contact">
       <h2>Entre em Contato</h2>
-      <form id="contactForm">
+      <form id="contactForm" novalidate>
         <label>
           Nome
-          <input type="text" placeholder="Seu nome" required>
+          <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+          <span class="error-message" id="nameError"></span>
         </label>
 
         <label>
           Email
-          <input type="email" placeholder="Seu email" required>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+          <span class="error-message" id="emailError"></span>
+        </label>
+
+        <label>
+          Telefone
+          <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000">
+          <span class="error-message" id="phoneError"></span>
         </label>
 
         <label>
           Mensagem
-          <textarea placeholder="Digite sua mensagem"></textarea>
+          <textarea id="message" name="message" placeholder="Digite sua mensagem" required></textarea>
+          <span class="error-message" id="messageError"></span>
         </label>
 
-        <button type="submit">Enviar</button>
+        <button type="submit">Enviar Mensagem</button>
       </form>
     </section>
   </main>
 
   <footer>
-    <p>© 2026 EducaTech Academy</p>
-    <div class="social">
-      <a href="#">Instagram</a>
-      <a href="#">LinkedIn</a>
-      <a href="#">GitHub</a>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>EducaTech Academy</h3>
+        <p>Transformando vidas através da educação tecnológica.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Links Rápidos</h4>
+        <ul>
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#about">Sobre Nós</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Redes Sociais</h4>
+        <div class="social">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷 Instagram</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">💼 LinkedIn</a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">🐙 GitHub</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 EducaTech Academy. Todos os direitos reservados.</p>
     </div>
   </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a 
+    href="https://wa.me/5511999999999?text=Olá! Gostaria de saber mais sobre os cursos da EducaTech Academy." 
+    class="whatsapp-float" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    aria-label="Contato via WhatsApp"
+  >
+    <span class="whatsapp-icon">💬</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast"></div>
 
   <script src="script.js"></script>
 </body>
